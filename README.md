@@ -26,6 +26,25 @@ ollama pull phi3
 ollama pull tinyllama
 ```
 
+## Tech Stack
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+
+### Backend
+- FastAPI
+- Python
+- Server-Sent Events (SSE)
+
+### AI
+- Ollama
+- Phi-3
+- TinyLlama
+
 ## Quick start
 
 ### Option 1: Dev scripts (recommended)
@@ -43,7 +62,9 @@ chmod +x scripts/dev.sh
 ./scripts/dev.sh
 ```
 
-This starts the backend on `http://localhost:8001` and the frontend on `http://localhost:3000`.
+This starts the backend on `http://localhost:8000` and the frontend on `http://localhost:3000`.
+
+NOTE : IF THE PORT 8000 IS OCCUPIED, PLEASE USE 8001
 
 ### Option 2: Manual setup
 
