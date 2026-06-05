@@ -45,6 +45,20 @@ ollama pull tinyllama
 - Phi-3
 - TinyLlama
 
+## Screenshots
+
+### Code Preset
+
+![Code Preset](screenshots/prompt-preset-code.png)
+
+### Explain Preset
+
+![Explain Preset](screenshots/prompt-preset-explain.png)
+
+### Model Switching
+
+![Model Switching](screenshots/model-switcher.png)
+
 ## Quick start
 
 ### Option 1: Dev scripts (recommended)
