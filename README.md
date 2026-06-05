@@ -49,15 +49,15 @@ ollama pull tinyllama
 
 ### Code Preset
 
-![Code Preset](screenshots/prompt-preset-code.png)
+![Code Preset](screenshots/prompt-preset-code.png.png)
 
 ### Explain Preset
 
-![Explain Preset](screenshots/prompt-preset-explain.png)
+![Explain Preset](screenshots/prompt-preset-explain.png.png)
 
 ### Model Switching
 
-![Model Switching](screenshots/model-switcher.png)
+![Model Switching](screenshots/model-switcher.png.png)
 
 ## Quick start
 
