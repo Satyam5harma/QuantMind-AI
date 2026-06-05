@@ -1,6 +1,10 @@
-# QuantMind
+# QuantMind AI
 
-Local AI chat application for quantitative finance and analysis, powered by [Ollama](https://ollama.com) and a Next.js frontend.
+QuantMind AI is a GPT-style AI assistant powered by locally hosted large language models through Ollama.
+
+Built with Next.js and FastAPI, the platform delivers real-time streaming conversations, model switching, prompt presets, custom system prompts, and persistent chat history through a modern web interface.
+
+QuantMind AI demonstrates local LLM deployment, full-stack AI application development, and real-time inference without relying on cloud-hosted AI services.
 
 ## Architecture
 
@@ -39,7 +43,7 @@ chmod +x scripts/dev.sh
 ./scripts/dev.sh
 ```
 
-This starts the backend on `http://localhost:8000` and the frontend on `http://localhost:3000`.
+This starts the backend on `http://localhost:8001` and the frontend on `http://localhost:3000`.
 
 ### Option 2: Manual setup
 
